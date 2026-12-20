@@ -1,0 +1,98 @@
+.link a {
+    text-decoration: none;
+    color: #8b8484;
+
+    font-size: 30px;
+
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    background-image: url("momo.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: 1000px;
+    padding-top: 470px;
+
+
+    text-align: center;
+}
+
+.m {
+    color: #8b8484;
+    font-size: xx-large;
+}
+
+.con {
+    font-size: x-large;
+}
+
+.s {
+    color: #725f5f;
+    font-size: larger;
+}
+
+nav ul {
+    display: inline;
+    align-items: center;
+}
+
+nav ul li {
+    margin-right: 22px;
+    list-style: circle;
+    padding: 0px 20px;
+    font-size: 20px;
+}
+
+nav ul li:not(:last-child) {
+    border-right: 1px solid var(--second-color);
+}
+
+nav ul li a i {
+    color: var(--main-color);
+    /* display: flex;
+    align-items: center; */
+    margin-right: 8px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--main-color);
+    transition: 1s;
+}
+
+nav ul li a:hover {
+    padding-bottom: 10px;
+    border-bottom: 2px solid #121313;
+    color: #108f4d;
+
+    i {
+        color: #0a0f12;
+    }
+
+    /* margin-left: 15px; */
+    padding: 5px 30px;
+}
+
+.r {
+    padding-left: 25px;
+}
+
+.l {
+    margin-top: -350px;
+}
+
+.d {
+    margin-top: -100px;
+}
+
+.g {
+    font-size: 30px;
+    padding: 20px;
+    margin: 20px;
+    width: 30px;
+    height: 30px;
+    display: inline;
+    color: #8b8484;
+}

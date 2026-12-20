@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر الأجهزة الكهربائية</title>
+</head>
+<body>
+
+    <!-- رأس الصفحة -->
+    <header>
+        <h1>متجر الأجهزة الكهربائية الحديثة</h1>
+        <p>أفضل الأجهزة لمنزلك بأعلى جودة وأفضل الأسعار</p>
+        <hr>
+    </header>
+
+    <!-- شريط التنقل السريع -->
+    <nav>
+        <strong>القوائم السريعة:</strong>
+        <a href="#about">عن المتجر</a> |
+        <a href="#products">قائمة الأجهزة</a> |
+        <a href="#specs">مقارنة المواصفات والأسعار</a> |
+        <a href="#order">طلب جهاز</a>
+        <hr>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+
+        <!-- قسم عن المتجر -->
+        <section id="about">
+            <h2>1. عن المتجر</h2>
+            <p>نحن نقدم أفضل الأجهزة الكهربائية المنزلية التي تلبي احتياجات كل أسرة بأحدث التقنيات وأعلى معايير الأمان والجودة.</p>
+            <br>
+        </section>
+
+        <!-- قسم قائمة الأجهزة -->
+        <section id="products">
+            <h2>2. أبرز الأجهزة المتوفرة</h2>
+            <ul>
+                <li><strong>الثلاجات:</strong> موفرة للطاقة وذات سعات تخزين مختلفة.</li>
+                <li><strong>الغسالات:</strong> غسالات أوتوماتيكية وفوق أوتوماتيك بتكنولوجيا حديثة.</li>
+                <li><strong>المكيفات:</strong> تكييفات بارد/ساخن بقدرات مختلفة لتناسب جميع المساحات.</li>
+                <li><strong>المطابخ الصغيرة:</strong> خلاطات، أفران كهربائية، وماكينات إعداد القهوة.</li>
+            </ul>
+            <br>
+        </section>
+
+        <!-- قسم جدول المواصفات والأسعار (HTML Table) -->
+        <section id="specs">
+            <h2>3. جدول مواصفات الأجهزة</h2>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>اسم الجهاز</th>
+                        <th>الفئة</th>
+                        <th>القدرة / السعة</th>
+                        <th>الضمان</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ثلاجة نوفروست</td>
+                        <td>تبريد وتجميد</td>
+                        <td>16 قدم</td>
+                        <td>5 سنوات</td>
+                    </tr>
+                    <tr>
+                        <td>غسالة ملابس أوتوماتيك</td>
+                        <td>غسيل</td>
+                        <td>8 كيلو</td>
+                        <td>3 سنوات</td>
+                    </tr>
+                    <tr>
+                        <td>تكييف انفرتر</td>
+                        <td>تكييف وتبريد</td>
+                        <td>1.5 حصان</td>
+                        <td>5 سنوات</td>
+                    </tr>
+                    <tr>
+                        <td>فرن كهربائي</td>
+                        <td>تسخين وطهي</td>
+                        <td>46 لتر</td>
+                        <td>سنة واحدة</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+        </section>
+
+        <!-- قسم استمارة طلب جهاز (HTML Forms) -->
+        <section id="order">
+            <h2>4. استمارة طلب جهاز أو استفسار</h2>
+            <form>
+                <div>
+                    <label for="clientName">الاسم الكامل:</label><br>
+                    <input type="text" id="clientName" name="clientName" placeholder="أدخل اسمك هنا">
+                </div>
+                <br>
+                <div>
+                    <label for="phone">رقم الهاتف:</label><br>
+                    <input type="text" id="phone" name="phone" placeholder="010xxxxxxxx">
+                </div>
+                <br>
+                <div>
+                    <label for="deviceType">اختر الجهاز المطلوب:</label><br>
+                    <select id="deviceType" name="deviceType">
+                        <option value="fridge">ثلاجة</option>
+                        <option value="washer">غسالة</option>
+                        <option value="ac">تكييف</option>
+                        <option value="oven">فرن كهربائي</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="notes">ملاحظات إضافية:</label><br>
+                    <textarea id="notes" name="notes" rows="4" cols="30" placeholder="اكتب تفاصيل أو استفسار..."></textarea>
+                </div>
+                <br>
+                <button type="submit">إرسال الطلب</button>
+            </form>
+            <br>
+        </section>
+
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer>
+        <hr>
+        <p style="text-align: center;">جميع الحقوق محفوظة &copy; 2026 - متجر الأجهزة الكهربائية</p>
+    </footer>
+
+</body>
+</html>
