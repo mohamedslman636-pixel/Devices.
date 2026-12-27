@@ -4,51 +4,57 @@
      background-repeat: no-repeat;
      background-position: center;
      background-attachment: fixed;
-
+     letter-spacing: 5px;
+     word-spacing: 10px;
      background-size: 1000px;
      padding-top: 100px;
      padding-left: 6px;
      text-align: center;
+     display: inline-blockx;
+ }
+
+ .n {
+     font-size: 3vw;
  }
 
  .welcome {
      color: #8b8484;
-     font-size: 50px;
-     padding-top: 10px;
+     font-size: 4vw;
+     padding-top: 0px;
  }
 
  .welcome1 {
      color: #8b8484;
 
-     font-size: 40px;
+     font-size: 3.5vw;
  }
 
  .welcome2 {
      color: #8b8484;
 
-     font-size: 60px;
+     font-size: 5vw;
  }
 
  .m {
      color: #8b8484;
-
-
+     letter-spacing: 2px;
+     margin-top: -75px;
      display: inline;
      text-align: center;
      font-size: 30px;
  }
 
  #m {
-     font-size: 100px;
-     padding: 30px;
-     margin: 30px;
-     width: 50px;
-     height: 30px;
+     font-size: 7vw;
+     padding: 0px;
+     word-spacing: 15px;
+     letter-spacing: 32px;
+     height: 32px;
      text-align: center;
-
+     margin-top: -10px;
      color: #a68383;
 
-     margin: 20px;
+     margin: -6px;
 
  }
 
@@ -100,13 +106,13 @@
      text-decoration: none;
      color: #8b8484;
      margin-right: 10px;
-     font-size: 30px;
+     font-size: 2vw;
  }
 
  .t {
      color: #8b8484;
 
-     font-size: x-large
+     font-size: 2vw;
  }
 
  nav ul {
@@ -158,4 +164,8 @@
 
  #p {
      margin-top: -50px;
+ }
+
+ .klk {
+     letter-spacing: 10px;
  }
